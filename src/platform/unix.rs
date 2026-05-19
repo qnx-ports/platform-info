@@ -133,6 +133,7 @@ impl Debug for UTSName {
             target_os = "ios",
             target_os = "dragonfly",
             target_os = "freebsd",
+            target_os = "nto",
             target_os = "openbsd",
             target_os = "netbsd",
             target_os = "haiku"
@@ -171,6 +172,7 @@ impl PartialEq for UTSName {
             target_os = "ios",
             target_os = "dragonfly",
             target_os = "freebsd",
+            target_os = "nto",
             target_os = "openbsd",
             target_os = "netbsd",
             target_os = "haiku"
