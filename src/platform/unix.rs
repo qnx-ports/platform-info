@@ -136,7 +136,8 @@ impl Debug for UTSName {
             target_os = "nto",
             target_os = "openbsd",
             target_os = "netbsd",
-            target_os = "haiku"
+            target_os = "haiku",
+            target_os = "qnx",
         )))]
         {
             debug_struct = debug_struct.field("domainname", &oss_from_cstr(&self.0.domainname));
@@ -175,7 +176,8 @@ impl PartialEq for UTSName {
             target_os = "nto",
             target_os = "openbsd",
             target_os = "netbsd",
-            target_os = "haiku"
+            target_os = "haiku",
+            target_os = "qnx",
         )))]
         {
             equal = equal && (self.0.domainname == other.0.domainname);
